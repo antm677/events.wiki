@@ -1,0 +1,1 @@
+Event category `click` root.
